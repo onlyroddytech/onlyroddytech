@@ -3,19 +3,19 @@
 <img src="assets/banner.svg" width="100%" alt="Divine Ofeh, Founder and CEO of Roddy Technologies Ltd. Built in Africa for the world." />
 
 <a href="https://roddytechnologies.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=30&pause=900&duration=2800&color=8B5CF6&background=00000000&center=true&vCenter=true&width=720&height=60&lines=I+am+Divine+Ofeh;Founder+%C2%B7+Roddy+Technologies+Ltd;Roddy+Labs+%C2%B7+RShopRefill+%C2%B7+Roddy+Intelligence;Code.+Ship.+Iterate.+Scale." alt="I am Divine Ofeh. Founder, Roddy Technologies Ltd. Roddy Labs, RShopRefill, Roddy Intelligence. Code. Ship. Iterate. Scale." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&pause=1000&duration=2600&color=3B82F6&background=00000000&center=true&vCenter=true&width=520&height=50&lines=Founder+%C2%B7+Roddy+Technologies;Building+RShopRefill;Building+Roddy+Labs;Code.+Ship.+Iterate.+Scale." alt="Founder, Roddy Technologies. Building RShopRefill. Building Roddy Labs. Code. Ship. Iterate. Scale." />
 </a>
 
 <br/>
 
-[![Profile Views](https://komarev.com/ghpvc/?username=onlyroddytech&label=Profile%20Views&color=8b5cf6&style=for-the-badge)](https://github.com/onlyroddytech)
+[![Profile Views](https://komarev.com/ghpvc/?username=onlyroddytech&label=Profile%20Views&color=3b82f6&style=for-the-badge)](https://github.com/onlyroddytech)
 [![Website](https://img.shields.io/badge/Website-2563eb?style=for-the-badge&logo=safari&logoColor=ffffff)](https://roddytechnologies.com)
-[![Mail](https://img.shields.io/badge/Mail-ea4335?style=for-the-badge&logo=gmail&logoColor=ffffff)](mailto:divine@roddytechnologies.com)
+[![Mail](https://img.shields.io/badge/Mail-1d4ed8?style=for-the-badge&logo=gmail&logoColor=ffffff)](mailto:divine@roddytechnologies.com)
 
-[![Location](https://img.shields.io/badge/Location-Cameroon-059669?style=for-the-badge&labelColor=1f2937)](https://github.com/onlyroddytech)
-[![Focus](https://img.shields.io/badge/Focus-B2B_Software_%2B_B2C_Marketplace-7c3aed?style=for-the-badge&labelColor=1f2937)](https://github.com/onlyroddytech)
-[![Stack](https://img.shields.io/badge/Stack-Laravel_%2B_React_19_%2B_Framer_Motion-ff2d20?style=for-the-badge&logo=laravel&logoColor=ffffff&labelColor=1f2937)](https://github.com/onlyroddytech)
-[![Status](https://img.shields.io/badge/Status-Shipping_Daily-d97706?style=for-the-badge&labelColor=1f2937)](https://github.com/onlyroddytech)
+[![Location](https://img.shields.io/badge/Location-Cameroon-2563eb?style=for-the-badge&labelColor=0f172a)](https://github.com/onlyroddytech)
+[![Focus](https://img.shields.io/badge/Focus-B2B_Software_%2B_B2C_Marketplace-1d4ed8?style=for-the-badge&labelColor=0f172a)](https://github.com/onlyroddytech)
+[![Stack](https://img.shields.io/badge/Stack-Laravel_%2B_React_19_%2B_Framer_Motion-1d4ed8?style=for-the-badge&logo=laravel&logoColor=ffffff&labelColor=0f172a)](https://github.com/onlyroddytech)
+[![Status](https://img.shields.io/badge/Status-Shipping_Daily-3b82f6?style=for-the-badge&labelColor=0f172a)](https://github.com/onlyroddytech)
 
 <br/>
 
@@ -30,11 +30,11 @@ We are not building disconnected projects. We are building a connected ecosystem
 <br/>
 
 [![Roddy Technologies](https://img.shields.io/badge/%E2%97%8F%20LIVE-RODDY_TECHNOLOGIES-2563eb?style=for-the-badge&labelColor=16a34a)](https://roddytechnologies.com)
-[![Roddy Labs](https://img.shields.io/badge/%E2%97%8F%20LIVE-RODDY_LABS-7c3aed?style=for-the-badge&labelColor=16a34a)](#roddy-labs)
-[![RShopRefill](https://img.shields.io/badge/%E2%97%8F%20LIVE-RSHOPREFILL-db2777?style=for-the-badge&labelColor=16a34a)](#rshoprefill)
-[![Roddy Intelligence](https://img.shields.io/badge/%E2%97%8F%20LIVE-RODDY_INTELLIGENCE-d97706?style=for-the-badge&labelColor=16a34a)](#roddy-intelligence)
-[![Roddy B2B](https://img.shields.io/badge/%E2%97%8B%20PLANNED-RODDY_B2B-4b5563?style=for-the-badge&labelColor=6b7280)](#ecosystem)
-[![Roddy Developer API](https://img.shields.io/badge/%E2%97%8B%20PLANNED-RODDY_DEVELOPER_API-4b5563?style=for-the-badge&labelColor=6b7280)](#developer-api)
+[![Roddy Labs](https://img.shields.io/badge/%E2%97%8F%20LIVE-RODDY_LABS-1d4ed8?style=for-the-badge&labelColor=16a34a)](#roddy-labs)
+[![RShopRefill](https://img.shields.io/badge/%E2%97%8F%20LIVE-RSHOPREFILL-2563eb?style=for-the-badge&labelColor=16a34a)](#rshoprefill)
+[![Roddy Intelligence](https://img.shields.io/badge/%E2%97%8F%20LIVE-RODDY_INTELLIGENCE-3b82f6?style=for-the-badge&labelColor=16a34a)](#roddy-intelligence)
+[![Roddy B2B](https://img.shields.io/badge/%E2%97%8B%20PLANNED-RODDY_B2B-475569?style=for-the-badge&labelColor=64748b)](#ecosystem)
+[![Roddy Developer API](https://img.shields.io/badge/%E2%97%8B%20PLANNED-RODDY_DEVELOPER_API-475569?style=for-the-badge&labelColor=64748b)](#developer-api)
 
 </div>
 
@@ -83,29 +83,29 @@ Founder and CEO **Divine Ofeh** at [divine@roddytechnologies.com](mailto:divine@
       <td align="center"><img src="https://img.shields.io/badge/%E2%97%8F%20LIVE-16a34a?style=flat-square" alt="Live"/></td>
     </tr>
     <tr>
-      <td><a href="https://roddylabs.com"><strong>Roddy Labs</strong></a><br/><img src="https://img.shields.io/badge/PLATFORM-7c3aed?style=flat-square&logo=docker&logoColor=ffffff" alt="Platform"/></td>
+      <td><a href="https://roddylabs.com"><strong>Roddy Labs</strong></a><br/><img src="https://img.shields.io/badge/PLATFORM-1d4ed8?style=flat-square&logo=docker&logoColor=ffffff" alt="Platform"/></td>
       <td>Live technology platform supporting the company's services, products, and workflows</td>
       <td align="center"><img src="https://img.shields.io/badge/%E2%97%8F%20LIVE-16a34a?style=flat-square" alt="Live"/></td>
     </tr>
     <tr>
-      <td><a href="https://rshoprefill.com"><strong>RShopRefill</strong></a><br/><img src="https://img.shields.io/badge/%E2%98%85%20FLAGSHIP%20B2C-db2777?style=flat-square&logo=shopify&logoColor=ffffff" alt="Flagship B2C"/></td>
+      <td><a href="https://rshoprefill.com"><strong>RShopRefill</strong></a><br/><img src="https://img.shields.io/badge/%E2%98%85%20FLAGSHIP%20B2C-2563eb?style=flat-square&logo=shopify&logoColor=ffffff" alt="Flagship B2C"/></td>
       <td><strong>The flagship live product.</strong> Consumer digital marketplace: gift cards, travel eSIMs, airtime, data bundles, and bill payments</td>
       <td align="center"><img src="https://img.shields.io/badge/%E2%97%8F%20LIVE-16a34a?style=flat-square" alt="Live"/></td>
     </tr>
     <tr>
-      <td><a href="https://roddylabs.com/roddy-ai"><strong>Roddy Intelligence</strong></a><br/><img src="https://img.shields.io/badge/AI-d97706?style=flat-square&logo=openai&logoColor=ffffff" alt="AI"/></td>
+      <td><a href="https://roddylabs.com/roddy-ai"><strong>Roddy Intelligence</strong></a><br/><img src="https://img.shields.io/badge/AI-3b82f6?style=flat-square&logo=openai&logoColor=ffffff" alt="AI"/></td>
       <td>Intelligence and automation layer assisting users with tasks, projects, workflows, and automation</td>
       <td align="center"><img src="https://img.shields.io/badge/%E2%97%8F%20LIVE-16a34a?style=flat-square" alt="Live"/></td>
     </tr>
     <tr>
-      <td><strong>Roddy B2B</strong><br/><img src="https://img.shields.io/badge/B2B-4b5563?style=flat-square&logo=docker&logoColor=ffffff" alt="B2B"/></td>
+      <td><strong>Roddy B2B</strong><br/><img src="https://img.shields.io/badge/B2B-475569?style=flat-square&logo=docker&logoColor=ffffff" alt="B2B"/></td>
       <td>Planned B2B services and tools for business customers</td>
-      <td align="center"><img src="https://img.shields.io/badge/%E2%97%8B%20PLANNED-6b7280?style=flat-square" alt="Planned"/></td>
+      <td align="center"><img src="https://img.shields.io/badge/%E2%97%8B%20PLANNED-64748b?style=flat-square" alt="Planned"/></td>
     </tr>
     <tr>
-      <td><a href="#developer-api"><strong>Roddy Developer API</strong></a><br/><img src="https://img.shields.io/badge/API-4b5563?style=flat-square&logo=postman&logoColor=ffffff" alt="API"/></td>
+      <td><a href="#developer-api"><strong>Roddy Developer API</strong></a><br/><img src="https://img.shields.io/badge/API-475569?style=flat-square&logo=postman&logoColor=ffffff" alt="API"/></td>
       <td>Will let approved developers and businesses integrate selected existing Roddy products into their own applications</td>
-      <td align="center"><img src="https://img.shields.io/badge/%E2%97%8B%20PLANNED-6b7280?style=flat-square" alt="Planned"/></td>
+      <td align="center"><img src="https://img.shields.io/badge/%E2%97%8B%20PLANNED-64748b?style=flat-square" alt="Planned"/></td>
     </tr>
   </tbody>
 </table>
@@ -140,8 +140,8 @@ Each of these is a distribution problem as much as a technology problem. Solving
 
 ## Roddy Labs
 
-[![Roddy Labs](https://img.shields.io/badge/RODDY%20LABS-7c3aed?style=for-the-badge)](#roddy-labs)
-[![Operational Platform](https://img.shields.io/badge/OPERATIONAL%20PLATFORM-5b21b6?style=for-the-badge)](#roddy-labs)
+[![Roddy Labs](https://img.shields.io/badge/RODDY%20LABS-1d4ed8?style=for-the-badge)](#roddy-labs)
+[![Operational Platform](https://img.shields.io/badge/OPERATIONAL%20PLATFORM-1e3a8a?style=for-the-badge)](#roddy-labs)
 [![Live](https://img.shields.io/badge/%E2%97%8F%20LIVE-16a34a?style=for-the-badge)](#roddy-labs)
 
 ### The operational core of the ecosystem
@@ -151,8 +151,8 @@ infrastructure, tools, and workflows.
 
 <br/>
 
-[![Visit Roddy Labs](https://img.shields.io/badge/VISIT%20RODDY%20LABS-7c3aed?style=for-the-badge&logoColor=ffffff)](https://roddylabs.com)
-[![About Roddy Labs](https://img.shields.io/badge/ABOUT%20RODDY%20LABS-5b21b6?style=for-the-badge&logoColor=ffffff)](https://roddytechnologies.com/labs)
+[![Visit Roddy Labs](https://img.shields.io/badge/VISIT%20RODDY%20LABS-1d4ed8?style=for-the-badge&logoColor=ffffff)](https://roddylabs.com)
+[![About Roddy Labs](https://img.shields.io/badge/ABOUT%20RODDY%20LABS-1e3a8a?style=for-the-badge&logoColor=ffffff)](https://roddytechnologies.com/labs)
 
 </div>
 
@@ -166,10 +166,10 @@ flowchart LR
     labs --> domains["Domains and DNS"]
     labs --> tools["Developer tools"]
     labs --> ai["Roddy AI and automation"]
-    classDef who fill:#1e40af,stroke:#60a5fa,color:#ffffff
-    classDef core fill:#7c3aed,stroke:#c4b5fd,stroke-width:2px,color:#ffffff
-    classDef service fill:#be185d,stroke:#f9a8d4,color:#ffffff
-    classDef intel fill:#b45309,stroke:#fcd34d,color:#ffffff
+    classDef who fill:#1e3a8a,stroke:#60a5fa,color:#ffffff
+    classDef core fill:#2563eb,stroke:#93c5fd,stroke-width:2px,color:#ffffff
+    classDef service fill:#1d4ed8,stroke:#60a5fa,color:#ffffff
+    classDef intel fill:#3b82f6,stroke:#bfdbfe,color:#ffffff
     class people who
     class labs core
     class projects,hosting,domains,tools service
@@ -254,8 +254,8 @@ Every other part of the company runs through it. Client projects are built and d
 
 ## RShopRefill
 
-[![RShopRefill](https://img.shields.io/badge/RSHOPREFILL-db2777?style=for-the-badge&logo=shopify&logoColor=ffffff)](https://rshoprefill.com)
-[![Flagship](https://img.shields.io/badge/%E2%98%85%20FLAGSHIP%20PRODUCT-9d174d?style=for-the-badge)](#rshoprefill)
+[![RShopRefill](https://img.shields.io/badge/RSHOPREFILL-2563eb?style=for-the-badge&logo=shopify&logoColor=ffffff)](https://rshoprefill.com)
+[![Flagship](https://img.shields.io/badge/%E2%98%85%20FLAGSHIP%20PRODUCT-1e40af?style=for-the-badge)](#rshoprefill)
 [![Live](https://img.shields.io/badge/%E2%97%8F%20LIVE-16a34a?style=for-the-badge)](https://rshoprefill.com)
 
 ### Our flagship live product
@@ -265,7 +265,7 @@ and the distribution layer of the ecosystem.
 
 <br/>
 
-[![Visit RShopRefill](https://img.shields.io/badge/VISIT%20RSHOPREFILL-db2777?style=for-the-badge&logoColor=ffffff)](https://rshoprefill.com)
+[![Visit RShopRefill](https://img.shields.io/badge/VISIT%20RSHOPREFILL-2563eb?style=for-the-badge&logoColor=ffffff)](https://rshoprefill.com)
 
 </div>
 
@@ -282,23 +282,23 @@ RShopRefill is live and generating revenue. It is where the company earns today,
   </thead>
   <tbody>
     <tr>
-      <td><img src="https://img.shields.io/badge/Digital%20Gift%20Cards-db2777?style=flat-square" alt="Digital Gift Cards"/></td>
+      <td><img src="https://img.shields.io/badge/Digital%20Gift%20Cards-1e3a8a?style=flat-square" alt="Digital Gift Cards"/></td>
       <td>Global and regional brand catalogue</td>
     </tr>
     <tr>
-      <td><img src="https://img.shields.io/badge/Travel%20eSIMs-2563eb?style=flat-square" alt="Travel eSIMs"/></td>
+      <td><img src="https://img.shields.io/badge/Travel%20eSIMs-1e40af?style=flat-square" alt="Travel eSIMs"/></td>
       <td>Global and regional data plans for travellers</td>
     </tr>
     <tr>
-      <td><img src="https://img.shields.io/badge/Mobile%20Airtime-16a34a?style=flat-square" alt="Mobile Airtime"/></td>
+      <td><img src="https://img.shields.io/badge/Mobile%20Airtime-1d4ed8?style=flat-square" alt="Mobile Airtime"/></td>
       <td>Top ups across supported networks</td>
     </tr>
     <tr>
-      <td><img src="https://img.shields.io/badge/Data%20Bundles-7c3aed?style=flat-square" alt="Data Bundles"/></td>
+      <td><img src="https://img.shields.io/badge/Data%20Bundles-2563eb?style=flat-square" alt="Data Bundles"/></td>
       <td>Mobile data across supported networks</td>
     </tr>
     <tr>
-      <td><img src="https://img.shields.io/badge/Bill%20Payments-d97706?style=flat-square" alt="Bill Payments"/></td>
+      <td><img src="https://img.shields.io/badge/Bill%20Payments-3b82f6?style=flat-square" alt="Bill Payments"/></td>
       <td>Utilities, subscriptions, and services</td>
     </tr>
   </tbody>
@@ -312,9 +312,9 @@ RShopRefill is live and generating revenue. It is where the company earns today,
 
 ## Roddy Intelligence
 
-[![Roddy Intelligence](https://img.shields.io/badge/RODDY%20INTELLIGENCE-d97706?style=for-the-badge)](https://roddylabs.com/roddy-ai)
+[![Roddy Intelligence](https://img.shields.io/badge/RODDY%20INTELLIGENCE-3b82f6?style=for-the-badge)](https://roddylabs.com/roddy-ai)
 [![Live](https://img.shields.io/badge/%E2%97%8F%20LIVE-16a34a?style=for-the-badge)](https://roddylabs.com/roddy-ai)
-[![Try Roddy AI](https://img.shields.io/badge/TRY%20RODDY%20AI-b45309?style=for-the-badge&logoColor=ffffff)](https://roddylabs.com/roddy-ai)
+[![Try Roddy AI](https://img.shields.io/badge/TRY%20RODDY%20AI-1e40af?style=for-the-badge&logoColor=ffffff)](https://roddylabs.com/roddy-ai)
 
 **The intelligence and automation layer across the ecosystem.**
 
@@ -328,7 +328,7 @@ Roddy Intelligence is live as the intelligence and automation layer across the e
 
 <div align="center">
 
-[![Planned](https://img.shields.io/badge/%E2%97%8B%20PLANNED-NOT%20YET%20PUBLIC-4b5563?style=for-the-badge&labelColor=6b7280)](#developer-api)
+[![Planned](https://img.shields.io/badge/%E2%97%8B%20PLANNED-NOT%20YET%20PUBLIC-475569?style=for-the-badge&labelColor=64748b)](#developer-api)
 
 </div>
 
@@ -449,20 +449,20 @@ The order matters. We would rather deepen what already works and earn trust in t
 
 ## Now Building
 
-```diff
-@@ roddy --status @@
+```bash
+$ roddy --status
 
-+ [live]  Roddy Technologies   :: corporate brand, website
-+ [live]  Roddy Labs           :: operational platform
-+ [live]  RShopRefill (B2C)    :: ★ flagship marketplace
-+ [live]  Roddy Intelligence   :: assistance and automation
-+ [live]  Client projects      :: businesses, startups, students
-  [plan]  Roddy B2B            :: business offering and tools
-  [plan]  Roddy Developer API  :: approved product access
+[live]  Roddy Technologies   :: corporate brand, website
+[live]  Roddy Labs           :: operational platform
+[live]  RShopRefill (B2C)    :: ★ flagship marketplace
+[live]  Roddy Intelligence   :: assistance and automation
+[live]  Client projects      :: businesses, startups, students
+[plan]  Roddy B2B            :: business offering and tools
+[plan]  Roddy Developer API  :: approved product access
 
-  focus   ::  one ecosystem, not separate projects
-  uptime  ::  shipping daily
-  mode    ::  build, ship, iterate
+focus   ::  one ecosystem, not separate projects
+uptime  ::  shipping daily
+mode    ::  build, ship, iterate
 ```
 
 <br/>
@@ -481,7 +481,7 @@ We are building this deliberately, in a market we understand, from inside it. If
 
 <br/>
 
-[![Investor Enquiries](https://img.shields.io/badge/INVESTOR%20%26%20PARTNER%20ENQUIRIES-7c3aed?style=for-the-badge&logoColor=ffffff)](mailto:divine@roddytechnologies.com)
+[![Investor Enquiries](https://img.shields.io/badge/INVESTOR%20%26%20PARTNER%20ENQUIRIES-1d4ed8?style=for-the-badge&logoColor=ffffff)](mailto:divine@roddytechnologies.com)
 
 </div>
 
@@ -528,70 +528,70 @@ My best work lives in private repos. Real products ship, not just commits.</i></
 
 `backend`
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=ffffff)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=ffffff)
-![Livewire](https://img.shields.io/badge/Livewire-FB70A9?style=flat-square&logo=livewire&logoColor=ffffff)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=ffffff)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=ffffff)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=ffffff)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=ffffff)
+![PHP](https://img.shields.io/badge/PHP-1E3A8A?style=flat-square&logo=php&logoColor=FFFFFF)
+![Laravel](https://img.shields.io/badge/Laravel-1E3A8A?style=flat-square&logo=laravel&logoColor=FFFFFF)
+![Livewire](https://img.shields.io/badge/Livewire-1E3A8A?style=flat-square&logo=livewire&logoColor=FFFFFF)
+![Node.js](https://img.shields.io/badge/Node.js-1E3A8A?style=flat-square&logo=nodedotjs&logoColor=FFFFFF)
+![MySQL](https://img.shields.io/badge/MySQL-1E3A8A?style=flat-square&logo=mysql&logoColor=FFFFFF)
+![MongoDB](https://img.shields.io/badge/MongoDB-1E3A8A?style=flat-square&logo=mongodb&logoColor=FFFFFF)
+![Redis](https://img.shields.io/badge/Redis-1E3A8A?style=flat-square&logo=redis&logoColor=FFFFFF)
 
 `frontend`
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=ffffff)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000000)
-![React](https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=000000)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=ffffff)
-![Blade](https://img.shields.io/badge/Blade-F05340?style=flat-square&logo=laravel&logoColor=ffffff)
-![Alpine.js](https://img.shields.io/badge/Alpine.js-8BC0D0?style=flat-square&logo=alpinedotjs&logoColor=000000)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=ffffff)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=ffffff)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=ffffff)
+![TypeScript](https://img.shields.io/badge/TypeScript-1E3A8A?style=flat-square&logo=typescript&logoColor=FFFFFF)
+![JavaScript](https://img.shields.io/badge/JavaScript-1E3A8A?style=flat-square&logo=javascript&logoColor=FFFFFF)
+![React](https://img.shields.io/badge/React_19-1E3A8A?style=flat-square&logo=react&logoColor=FFFFFF)
+![Next.js](https://img.shields.io/badge/Next.js-1E3A8A?style=flat-square&logo=nextdotjs&logoColor=FFFFFF)
+![Blade](https://img.shields.io/badge/Blade-1E3A8A?style=flat-square&logo=laravel&logoColor=FFFFFF)
+![Alpine.js](https://img.shields.io/badge/Alpine.js-1E3A8A?style=flat-square&logo=alpinedotjs&logoColor=FFFFFF)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-1E3A8A?style=flat-square&logo=tailwindcss&logoColor=FFFFFF)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-1E3A8A?style=flat-square&logo=framer&logoColor=FFFFFF)
+![Vite](https://img.shields.io/badge/Vite-1E3A8A?style=flat-square&logo=vite&logoColor=FFFFFF)
 
 `mobile`
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=ffffff)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=ffffff)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=ffffff)
+![Flutter](https://img.shields.io/badge/Flutter-1E3A8A?style=flat-square&logo=flutter&logoColor=FFFFFF)
+![Dart](https://img.shields.io/badge/Dart-1E3A8A?style=flat-square&logo=dart&logoColor=FFFFFF)
+![React Native](https://img.shields.io/badge/React_Native-1E3A8A?style=flat-square&logo=react&logoColor=FFFFFF)
+![Expo](https://img.shields.io/badge/Expo-1E3A8A?style=flat-square&logo=expo&logoColor=FFFFFF)
 
 `infra & ci`
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=000000)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=ffffff)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=ffffff)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=ffffff)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=ffffff)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=ffffff)
+![Linux](https://img.shields.io/badge/Linux-1E3A8A?style=flat-square&logo=linux&logoColor=FFFFFF)
+![Docker](https://img.shields.io/badge/Docker-1E3A8A?style=flat-square&logo=docker&logoColor=FFFFFF)
+![Nginx](https://img.shields.io/badge/Nginx-1E3A8A?style=flat-square&logo=nginx&logoColor=FFFFFF)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-1E3A8A?style=flat-square&logo=cloudflare&logoColor=FFFFFF)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1E3A8A?style=flat-square&logo=githubactions&logoColor=FFFFFF)
+![Vercel](https://img.shields.io/badge/Vercel-1E3A8A?style=flat-square&logo=vercel&logoColor=FFFFFF)
 
 `services`
 
-![Resend](https://img.shields.io/badge/Resend-000000?style=flat-square&logo=resend&logoColor=ffffff)
-![Sentry](https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=ffffff)
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=ffffff)
-![Flutterwave](https://img.shields.io/badge/Flutterwave-F5A623?style=flat-square)
-![NowPayments](https://img.shields.io/badge/NowPayments-3B82F6?style=flat-square)
-![Mobile Money](https://img.shields.io/badge/Mobile_Money-FACC15?style=flat-square)
+![Resend](https://img.shields.io/badge/Resend-1E3A8A?style=flat-square&logo=resend&logoColor=FFFFFF)
+![Sentry](https://img.shields.io/badge/Sentry-1E3A8A?style=flat-square&logo=sentry&logoColor=FFFFFF)
+![Stripe](https://img.shields.io/badge/Stripe-1E3A8A?style=flat-square&logo=stripe&logoColor=FFFFFF)
+![Flutterwave](https://img.shields.io/badge/Flutterwave-1E3A8A?style=flat-square)
+![NowPayments](https://img.shields.io/badge/NowPayments-1E3A8A?style=flat-square)
+![Mobile Money](https://img.shields.io/badge/Mobile_Money-1E3A8A?style=flat-square)
 
 `ai`
 
-![Claude AI](https://img.shields.io/badge/Claude_AI-D97757?style=flat-square&logo=anthropic&logoColor=ffffff)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=ffffff)
-![Roddy AI](https://img.shields.io/badge/Roddy_AI-8B5CF6?style=flat-square)
+![Claude AI](https://img.shields.io/badge/Claude_AI-1E3A8A?style=flat-square&logo=anthropic&logoColor=FFFFFF)
+![OpenAI](https://img.shields.io/badge/OpenAI-1E3A8A?style=flat-square&logo=openai&logoColor=FFFFFF)
+![Roddy AI](https://img.shields.io/badge/Roddy_AI-2563EB?style=flat-square)
 
 `cms`
 
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=ffffff)
-![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=ffffff)
+![WordPress](https://img.shields.io/badge/WordPress-1E3A8A?style=flat-square&logo=wordpress&logoColor=FFFFFF)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-1E3A8A?style=flat-square&logo=woocommerce&logoColor=FFFFFF)
 
 `tooling`
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=ffffff)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=ffffff)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=ffffff)
-![Antigravity IDE](https://img.shields.io/badge/Antigravity_IDE-4285F4?style=flat-square&logo=google&logoColor=ffffff)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=ffffff)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=ffffff)
+![Git](https://img.shields.io/badge/Git-1E3A8A?style=flat-square&logo=git&logoColor=FFFFFF)
+![GitHub](https://img.shields.io/badge/GitHub-1E3A8A?style=flat-square&logo=github&logoColor=FFFFFF)
+![VS Code](https://img.shields.io/badge/VS_Code-1E3A8A?style=flat-square&logo=visualstudiocode&logoColor=FFFFFF)
+![Antigravity IDE](https://img.shields.io/badge/Antigravity_IDE-1E3A8A?style=flat-square&logo=google&logoColor=FFFFFF)
+![Postman](https://img.shields.io/badge/Postman-1E3A8A?style=flat-square&logo=postman&logoColor=FFFFFF)
+![Figma](https://img.shields.io/badge/Figma-1E3A8A?style=flat-square&logo=figma&logoColor=FFFFFF)
 
 <br/>
 
@@ -602,8 +602,8 @@ My best work lives in private repos. Real products ship, not just commits.</i></
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=onlyroddytech&hide_border=true&background=0D1117&stroke=30363D&ring=8B5CF6&fire=EC4899&currStreakNum=FFFFFF&currStreakLabel=A78BFA&sideNums=FFFFFF&sideLabels=60A5FA&dates=9CA3AF" />
-  <img alt="GitHub contribution streak for onlyroddytech" src="https://streak-stats.demolab.com?user=onlyroddytech&hide_border=true&background=FFFFFF&stroke=D0D7DE&ring=7C3AED&fire=DB2777&currStreakNum=111827&currStreakLabel=7C3AED&sideNums=111827&sideLabels=2563EB&dates=6B7280" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=onlyroddytech&hide_border=true&background=0D1117&stroke=30363D&ring=3B82F6&fire=60A5FA&currStreakNum=FFFFFF&currStreakLabel=60A5FA&sideNums=FFFFFF&sideLabels=60A5FA&dates=9CA3AF" />
+  <img alt="GitHub contribution streak for onlyroddytech" src="https://streak-stats.demolab.com?user=onlyroddytech&hide_border=true&background=FFFFFF&stroke=D0D7DE&ring=1D4ED8&fire=2563EB&currStreakNum=111827&currStreakLabel=1D4ED8&sideNums=111827&sideLabels=2563EB&dates=64748B" />
 </picture>
 
 
@@ -640,18 +640,18 @@ Custom software, integrations, hosting, domains, and long-term technology partne
 
 **Divine Ofeh, Founder and CEO**
 
-[![CEO Email](https://img.shields.io/badge/divine%40roddytechnologies.com-EA4335?style=for-the-badge&logo=gmail&logoColor=ffffff)](mailto:divine@roddytechnologies.com)
-[![CEO WhatsApp](https://img.shields.io/badge/+237%20676%20700%20173-25D366?style=for-the-badge&logo=whatsapp&logoColor=ffffff)](https://wa.me/237676700173)
+[![CEO Email](https://img.shields.io/badge/divine%40roddytechnologies.com-1D4ED8?style=for-the-badge&logo=gmail&logoColor=ffffff)](mailto:divine@roddytechnologies.com)
+[![CEO WhatsApp](https://img.shields.io/badge/+237%20676%20700%20173-2563EB?style=for-the-badge&logo=whatsapp&logoColor=ffffff)](https://wa.me/237676700173)
 
 <br/>
 
 **Roddy Technologies Ltd**
 
-[![Official Email](https://img.shields.io/badge/hello%40roddytechnologies.com-EA4335?style=for-the-badge&logo=gmail&logoColor=ffffff)](mailto:hello@roddytechnologies.com)
-[![Global Contact](https://img.shields.io/badge/+1%20940%20238%206229-25D366?style=for-the-badge&logo=whatsapp&logoColor=ffffff)](https://wa.me/19402386229)
+[![Official Email](https://img.shields.io/badge/hello%40roddytechnologies.com-1D4ED8?style=for-the-badge&logo=gmail&logoColor=ffffff)](mailto:hello@roddytechnologies.com)
+[![Global Contact](https://img.shields.io/badge/+1%20940%20238%206229-2563EB?style=for-the-badge&logo=whatsapp&logoColor=ffffff)](https://wa.me/19402386229)
 [![Website](https://img.shields.io/badge/roddytechnologies.com-2563EB?style=for-the-badge&logo=safari&logoColor=ffffff)](https://roddytechnologies.com)
 [![Company LinkedIn](https://img.shields.io/badge/Roddy_Technologies-0A66C2?style=for-the-badge&logoColor=ffffff)](https://www.linkedin.com/company/roddy-technologies/)
-[![GitHub](https://img.shields.io/badge/@onlyroddytech-181717?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/onlyroddytech)
+[![GitHub](https://img.shields.io/badge/@onlyroddytech-0f172a?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/onlyroddytech)
 
 </div>
 
@@ -687,11 +687,11 @@ Custom software, integrations, hosting, domains, and long-term technology partne
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZmZmZiI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyNSAweiIvPjwvc3ZnPgo%3D)](https://www.linkedin.com/in/roddylabs)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=ffffff)](https://x.com/roddytech237)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=ffffff)](https://www.instagram.com/onlyroddytech)
-[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=ffffff)](https://www.tiktok.com/@onlyroddytech)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=ffffff)](https://www.facebook.com/share/1DDEjy77GN/)
-[![Linktree](https://img.shields.io/badge/Linktree-43E55E?style=for-the-badge&logo=linktree&logoColor=000000)](https://linktr.ee/RoddyLabs)
+[![X](https://img.shields.io/badge/X-0F172A?style=for-the-badge&logo=x&logoColor=ffffff)](https://x.com/roddytech237)
+[![Instagram](https://img.shields.io/badge/Instagram-1D4ED8?style=for-the-badge&logo=instagram&logoColor=ffffff)](https://www.instagram.com/onlyroddytech)
+[![TikTok](https://img.shields.io/badge/TikTok-0F172A?style=for-the-badge&logo=tiktok&logoColor=ffffff)](https://www.tiktok.com/@onlyroddytech)
+[![Facebook](https://img.shields.io/badge/Facebook-1D4ED8?style=for-the-badge&logo=facebook&logoColor=ffffff)](https://www.facebook.com/share/1DDEjy77GN/)
+[![Linktree](https://img.shields.io/badge/Linktree-2563EB?style=for-the-badge&logo=linktree&logoColor=ffffff)](https://linktr.ee/RoddyLabs)
 
 </div>
 

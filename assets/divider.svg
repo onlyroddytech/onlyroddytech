@@ -4,8 +4,8 @@
       <stop offset="0" stop-color="#1d4ed8" stop-opacity="0"/>
       <stop offset="0.2" stop-color="#1d4ed8"/>
       <stop offset="0.5" stop-color="#3b82f6"/>
-      <stop offset="0.8" stop-color="#60a5fa"/>
-      <stop offset="1" stop-color="#60a5fa" stop-opacity="0"/>
+      <stop offset="0.8" stop-color="#22c55e"/>
+      <stop offset="1" stop-color="#22c55e" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <rect x="0" y="2" width="1000" height="4" rx="2" fill="url(#line)"/>

@@ -593,7 +593,7 @@ My best work lives in private repos. Real products ship, not just commits.</i></
 
 <img height="155" src="https://github-readme-stats.vercel.app/api?username=onlyroddytech&show_icons=true&theme=transparent&bg_color=060607&title_color=3b82f6&icon_color=3b82f6&text_color=ffffff&border_color=060607&hide_border=false&include_all_commits=true&count_private=true&custom_title=GitHub%20Stats" />
 &nbsp;
-<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=onlyroddytech&layout=compact&theme=transparent&bg_color=060607&title_color=3b82f6&text_color=ffffff&border_color=060607&hide_border=false&langs_count=8&custom_title=Languages" />
+<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=onlyroddytech&layout=compact&theme=transparent&bg_color=060607&title_color=3b82f6&text_color=ffffff&border_color=060607&hide_border=false&langs_count=8&custom_title=Languages&v=2" />
 
 <br/><br/>
 
@@ -601,7 +601,7 @@ My best work lives in private repos. Real products ship, not just commits.</i></
 
 <br/>
 
-[![Activity](https://github-readme-activity-graph.vercel.app/graph?username=onlyroddytech&bg_color=060607&color=3b82f6&line=3b82f6&point=ffffff&area=true&area_color=3b82f6&hide_border=false&border_color=060607&radius=8&custom_title=Contribution%20Activity)](https://github.com/onlyroddytech)
+[![Activity](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=onlyroddytech&bg_color=060607&color=3b82f6&line=3b82f6&point=ffffff&area=true&area_color=3b82f6&hide_border=false&border_color=060607&radius=8&custom_title=Contribution%20Activity)](https://github.com/onlyroddytech)
 
 </div>
 
